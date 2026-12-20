@@ -19,5 +19,6 @@ All notable changes to Red Replies are recorded here. Versions follow the versio
 - Works with the WhatsApp Business connection available to the agent and does not replace it.
 - Structure validation with `node scripts/validate-template.mjs`.
 - MIT license.
+- Fixed the logo so both R letters are the same size, and updated the banner to use it. Reduced the banner subtitle size so the full line fits.
 
 The validation check confirms the repository structure and metadata. It does not test the skills inside an app or connect to WhatsApp.
