@@ -1,0 +1,24 @@
+{
+  "name": "red-replies",
+  "displayName": "Red Replies",
+  "version": "0.1.0",
+  "description": "Red Replies helps small businesses handle customer conversations on WhatsApp Business: summarize chats, draft replies in the customer's language, prepare follow-ups, templates, and FAQs, and list unanswered conversations, with every outgoing message kept as a draft until the owner approves it.",
+  "author": {
+    "name": "RAMZISS"
+  },
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "category": "productivity",
+  "keywords": [
+    "red-replies",
+    "whatsapp-business",
+    "customer-support",
+    "small-business",
+    "reply-drafts",
+    "message-templates",
+    "faq",
+    "arabic",
+    "approval-first"
+  ],
+  "skills": "./skills/"
+}

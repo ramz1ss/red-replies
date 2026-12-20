@@ -1,0 +1,17 @@
+{
+  "name": "red-replies",
+  "owner": {
+    "name": "RAMZISS"
+  },
+  "metadata": {
+    "description": "Red Replies plugin for customer conversations on WhatsApp Business.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "red-replies",
+      "source": "./plugins/red-replies",
+      "description": "Red Replies helps small businesses handle customer conversations on WhatsApp Business: summarize chats, draft replies in the customer's language, prepare follow-ups, templates, and FAQs, and list unanswered conversations, with every outgoing message kept as a draft until the owner approves it."
+    }
+  ]
+}
